@@ -1,4 +1,4 @@
-# My First Gen (Oct 2025)
+# First Time (Oct 2025)
 def mapping_angka(angka):
     mapping = {
         "satu": 1, "dua": 2, "tiga": 3, "empat": 4, "lima": 5, 
