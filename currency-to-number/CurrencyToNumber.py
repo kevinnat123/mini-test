@@ -4,7 +4,7 @@ def mapping_angka(angka):
         "satu": 1, "dua": 2, "tiga": 3, "empat": 4, "lima": 5, 
         "enam": 6, "tujuh": 7, "delapan": 8, "sembilan": 9, "se": 1
     }
-    return mapping.get(angka) or ""
+    return mapping.get(angka, "")
 
 def puluhan(nilai):
     if nilai.find("puluh") > 0:
@@ -16,6 +16,8 @@ def puluhan(nilai):
         return angka
     elif nilai.find("belas") > 0:
         return mapping_angka(nilai.split("belas")[0]) + 10
+    else:
+        return mapping_angka(nilai)
     
 def ratusan(nilai):
     if nilai.find("ratus") > 0:
@@ -47,12 +49,6 @@ def jutaan(nilai):
         return angka
     return ribuan(nilai)
 
-def main_func(nilai):
-    nilai = "".join(nilai.lower().split(" "))
-    return jutaan(nilai)
-
-# t1 = "Seratus dua puluh lima ribu empat ratus lima belas"
-# t2 = "Empat puluh tujuh juta sembilan ratus sembilan puluh enam ribu sebelas"
-# t3 = "Tujuh puluh ribu lima puluh sembilan"
-
-# print(main_func(t1), main_func(t2), main_func(t3))
+def text_to_number(text: str) -> int:
+    text = "".join(text.lower().split(" "))
+    return jutaan(text)

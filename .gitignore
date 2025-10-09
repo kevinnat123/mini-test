@@ -1,0 +1,3 @@
+# Mengabaikan file Python yang dihasilkan secara otomatis
+__pycache__/
+.cache/
