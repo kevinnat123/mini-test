@@ -20,7 +20,7 @@ This repository serves as:
 
 ## ✅ Available Solutions
 
-- [Grading System](grading-system/)  
+- [Grading System](grading-students/)  
   A function that adjusts student grades based on specific rounding rules.
 
 More folders will be added as additional challenges are solved.
