@@ -15,9 +15,9 @@ This grading system is commonly used to give students the benefit of the doubt w
 ✅ **Example:**
 
 ```python
-from grading import grade_students
+from GradingStudents import gradingStudents
 
 grades = [29, 54, 42, 89]
-adjusted = grade_students(grades)
+adjusted = gradingStudents(grades)
 print(adjusted)  # Output: [29, 55, 42, 90]
 ```
