@@ -1,6 +1,7 @@
 # 🎓 Grading System
 
 [HackerRank - Grading](https://www.hackerrank.com/challenges/grading/problem?isFullScreen=true)
+
 This folder contains a simple Python function to automatically **adjust student grades** based on a specific grading policy.
 
 ## 📌 Description
@@ -22,3 +23,15 @@ grades = [29, 54, 42, 89]
 adjusted = gradingStudents(grades)
 print(adjusted)  # Output: [29, 55, 42, 90]
 ```
+
+## 🧠 Approach
+
+1. Find the remainder using modulus.
+2. If the remainder is less than or equal to 3 or the score is less than 38, leave it as is.
+3. Otherwise, round the score.
+
+## 💡 Notes
+
+- All solutions are written in **Python 3**.
+- This problem is **publicly available** on HackerRank.
+- This repository is intended for **educational and learning purposes**.

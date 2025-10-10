@@ -1,6 +1,7 @@
 # 🍎🍊 Fruit Fall Counter
 
 [HackerRank - Apple and Orange](https://www.hackerrank.com/challenges/apple-and-orange/problem?isFullScreen=true)
+
 This Python script calculates how many apples and oranges fall **within** a specific range (representing a house) based on their distances from their respective trees.
 
 ## 📌 Description
@@ -49,3 +50,15 @@ print(count) # Output: [1, 1]
 - **Orange positions:**  
   `[15 + 5, 15 + (-6)]` → `[20, 9]`  
   ✅ Only one orange lands in the house range `[7, 11]` → `9`
+
+## 🧠 Approach
+
+1. Determine the landing position of each fruit by add it with tree's position.
+2. Check whether each fruit lands on the house.
+3. Count the number of fruits that land on the house.
+
+## 💡 Notes
+
+- All solutions are written in **Python 3**.
+- This problem is **publicly available** on HackerRank.
+- This repository is intended for **educational and learning purposes**.
