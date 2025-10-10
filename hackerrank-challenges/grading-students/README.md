@@ -1,5 +1,6 @@
 # 🎓 Grading System
 
+[HackerRank - Grading](https://www.hackerrank.com/challenges/grading/problem?isFullScreen=true)
 This folder contains a simple Python function to automatically **adjust student grades** based on a specific grading policy.
 
 ## 📌 Description

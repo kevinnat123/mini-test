@@ -1,5 +1,6 @@
 # 🍎🍊 Fruit Fall Counter
 
+[HackerRank - Apple and Orange](https://www.hackerrank.com/challenges/apple-and-orange/problem?isFullScreen=true)
 This Python script calculates how many apples and oranges fall **within** a specific range (representing a house) based on their distances from their respective trees.
 
 ## 📌 Description
